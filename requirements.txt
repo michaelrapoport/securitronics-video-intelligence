@@ -1,0 +1,17 @@
+ultralytics==8.1.2
+supervision==0.18.0
+numpy==1.24.3
+opencv-python==4.8.1.78
+PyQt6==6.8.0
+pytest==8.3.4
+pytest-qt==4.4.0
+anthropic==0.7.0
+torch==2.2.0
+torchvision==0.17.0
+pytest-cov==4.1.0
+mypy==1.8.0
+flake8==7.0.0
+black==24.1.1
+isort==5.13.2
+twine==5.0.0
+pycot==2.5.0

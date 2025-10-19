@@ -1,0 +1,54 @@
+2025-01-04 10:23:08,849 - __main__ - INFO - Starting test dashboard in debug mode...
+2025-01-04 10:23:08,850 - __main__ - INFO - Verifying environment setup...
+2025-01-04 10:23:08,850 - __main__ - DEBUG - Python version: 3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]
+2025-01-04 10:23:08,850 - __main__ - DEBUG - Python executable: C:\Python313\python.exe
+2025-01-04 10:23:08,850 - __main__ - DEBUG - Found directory: src/frontend/src/components
+2025-01-04 10:23:08,850 - __main__ - DEBUG - Found directory: src/shared/testing
+2025-01-04 10:23:08,850 - __main__ - DEBUG - Found directory: src/ai_models
+2025-01-04 10:23:08,851 - __main__ - DEBUG - Found directory: scripts
+2025-01-04 10:23:08,851 - __main__ - DEBUG - Found directory: test_reports
+2025-01-04 10:23:08,851 - __main__ - DEBUG - Found file: src/shared/testing/test_reporter.py
+2025-01-04 10:23:08,851 - __main__ - DEBUG - Found file: src/shared/testing/pytest_reporter.py
+2025-01-04 10:23:08,851 - __main__ - DEBUG - Found file: tests/test_sample.py
+2025-01-04 10:23:08,852 - __main__ - INFO - Starting frontend server in C:\c\projects\Agenticam\src\frontend
+2025-01-04 10:23:08,852 - __main__ - INFO - Installing frontend dependencies...
+2025-01-04 10:23:08,854 - __main__ - ERROR - Error starting frontend server: [WinError 2] The system cannot find the file specified
+2025-01-04 10:23:13,852 - __main__ - INFO - Frontend should be ready
+2025-01-04 10:23:13,852 - __main__ - INFO - Starting test execution...
+2025-01-04 10:23:13,858 - __main__ - ERROR - Error running tests: [WinError 2] The system cannot find the file specified
+2025-01-04 10:23:13,858 - __main__ - INFO - Test dashboard session ended
+2025-01-04 10:32:26,612 - __main__ - INFO - Starting test dashboard in debug mode...
+2025-01-04 10:32:26,613 - __main__ - INFO - Verifying environment setup...
+2025-01-04 10:32:26,613 - __main__ - DEBUG - Python version: 3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]
+2025-01-04 10:32:26,613 - __main__ - DEBUG - Python executable: C:\Python313\python.exe
+2025-01-04 10:32:26,614 - __main__ - DEBUG - Found directory: src/frontend/src/components
+2025-01-04 10:32:26,614 - __main__ - DEBUG - Found directory: src/shared/testing
+2025-01-04 10:32:26,614 - __main__ - DEBUG - Found directory: src/ai_models
+2025-01-04 10:32:26,614 - __main__ - DEBUG - Found directory: scripts
+2025-01-04 10:32:26,614 - __main__ - DEBUG - Found directory: test_reports
+2025-01-04 10:32:26,614 - __main__ - DEBUG - Found file: src/shared/testing/test_reporter.py
+2025-01-04 10:32:26,614 - __main__ - DEBUG - Found file: src/shared/testing/pytest_reporter.py
+2025-01-04 10:32:26,614 - __main__ - DEBUG - Found file: tests/test_sample.py
+2025-01-04 10:32:26,615 - __main__ - INFO - Starting frontend server in C:\c\projects\Agenticam\src\frontend
+2025-01-04 10:32:26,620 - __main__ - ERROR - Error starting frontend server: [WinError 2] The system cannot find the file specified
+2025-01-04 10:32:31,616 - __main__ - INFO - Frontend should be ready
+2025-01-04 10:32:31,616 - __main__ - INFO - Starting test execution...
+2025-01-04 10:32:31,623 - __main__ - ERROR - Error running tests: [WinError 2] The system cannot find the file specified
+2025-01-04 10:32:31,623 - __main__ - INFO - Test dashboard session ended
+2025-01-04 10:33:00,112 - __main__ - INFO - Starting test dashboard in debug mode...
+2025-01-04 10:33:00,112 - __main__ - INFO - Verifying environment setup...
+2025-01-04 10:33:00,112 - __main__ - DEBUG - Python version: 3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]
+2025-01-04 10:33:00,112 - __main__ - DEBUG - Python executable: C:\Python313\python.exe
+2025-01-04 10:33:02,690 - __main__ - INFO - Successfully installed pytest
+2025-01-04 10:33:02,690 - __main__ - DEBUG - Found directory: src/frontend/src/components
+2025-01-04 10:33:02,690 - __main__ - DEBUG - Found directory: src/shared/testing
+2025-01-04 10:33:02,690 - __main__ - DEBUG - Found directory: src/ai_models
+2025-01-04 10:33:02,690 - __main__ - DEBUG - Found directory: scripts
+2025-01-04 10:33:02,691 - __main__ - DEBUG - Found directory: test_reports
+2025-01-04 10:33:02,691 - __main__ - DEBUG - Found file: src/shared/testing/test_reporter.py
+2025-01-04 10:33:02,691 - __main__ - DEBUG - Found file: src/shared/testing/pytest_reporter.py
+2025-01-04 10:33:02,691 - __main__ - DEBUG - Found file: tests/test_sample.py
+2025-01-04 10:33:02,691 - __main__ - INFO - Starting frontend server in C:\c\projects\Agenticam\src\frontend
+2025-01-04 10:33:02,693 - __main__ - ERROR - Error starting frontend server: [WinError 2] The system cannot find the file specified
+2025-01-04 10:33:02,693 - __main__ - ERROR - Failed to start frontend
+2025-01-04 10:33:02,693 - __main__ - INFO - Test dashboard session ended

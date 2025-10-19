@@ -1,0 +1,16 @@
+pytest>=8.3.4
+PyQt6>=6.8.0
+pytest-qt>=4.4.0
+pytest-asyncio>=0.25.0
+PyQt6 
+pytest 
+pytest-qt 
+coverage 
+mypy 
+flake8 
+black 
+isort 
+pytype<2024.0.0  # Using older version for better Windows compatibility
+twine 
+anthropic
+pre-commit
