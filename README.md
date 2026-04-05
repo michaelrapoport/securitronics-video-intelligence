@@ -1,4 +1,5 @@
-# Agenticam
+# 🛡️ Securitronics Video Intelligence (Agenticam)
+### Real-time security video intelligence system for proactive monitoring and crime prevention.
 
 Agenticam is an advanced drone coordination and tracking system that combines swarm intelligence with enhanced object tracking capabilities.
 
