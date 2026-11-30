@@ -1,172 +1,71 @@
-# 🛡️ Securitronics Video Intelligence (Agenticam)
-### Real-time security video intelligence system for proactive monitoring and crime prevention.
+![securitronics-video-intelligence banner](assets/banner.png)
 
-Agenticam is an advanced drone coordination and tracking system that combines swarm intelligence with enhanced object tracking capabilities.
+# securitronics-video-intelligence
 
-## Features
+**Infrastructure scaffolding, dependency manifests, and YOLOv8 weights for the Agenticam drone-swarm and video intelligence system.**
 
-- Drone Swarm Management
-  - Multi-drone coordination
-  - Formation control
-  - Resilient communication
-  - Device management
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![React](https://img.shields.io/badge/React-18-61dafb?style=flat-square&logo=react&logoColor=black)](package.json)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ed?style=flat-square&logo=docker&logoColor=white)](docker-compose.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-Michael%20Rapoport-ea4aaa?style=flat-square&logo=github)](https://github.com/sponsors/michaelrapoport)
 
-- Advanced Tracking
-  - YOLO-based object detection and tracking
-  - Real-time position monitoring
-  - Movement pattern analysis
-  - Zone-based monitoring
+`securitronics-video-intelligence` defines the workspace configuration, multi-service container orchestration, Python/Qt6 and React/MUI dependency manifests, and pre-bundled `yolov8n.pt` object detection weights for the **Agenticam** security monitoring and drone coordination architecture.
 
-- System Intelligence
-  - Mission planning
-  - Resource tracking
-  - Performance optimization
-  - Security enhancement
+> **Repository Snapshot Note:** This repository currently contains root-level build, environment, container, and solution scaffolding (`Dockerfile`, `docker-compose.yml`, `Makefile`, `pyproject.toml`, `requirements.txt`, `package.json`, `setup_project.py`, `yolov8n.pt`) plus a `.gitmodules` pointer for `src/frontend`. Application source directories (`src/`, `tests/`, `config/`) are not populated in the main tree.
 
-## Installation
+## What Makes It Different
 
-1. Clone the repository
+- **Multi-Service Container Topology (`docker-compose.yml`):** Defines dedicated services for `windows-interface`, `ground-control`, `swarm-coordinator`, GPU-enabled `video-processor` (RTSP/RTMP), `mission-planner`, `telemetry-processor`, and `wintak-bridge` alongside MongoDB, Redis, Kafka, and InfluxDB.
+- **Pre-Bundled YOLOv8 Detection Weights (`yolov8n.pt`):** Ships Ultralytics YOLOv8n weights alongside `ultralytics`, `supervision`, `torch`, `torchvision`, `opencv-python`, and `anthropic` dependencies.
+- **Hybrid Desktop + Web Tooling:** Targets both a PyQt6 desktop interface (`pyproject.toml`, `Agenticam.sln`) and a React 18 / Material UI TypeScript frontend (`package.json`, `tsconfig.json`, `.gitmodules`).
 
-2. Install dependencies:
-```bash
-# Install core dependencies
-pip install -r requirements.txt
+## Key Capabilities
 
-# Optional: Install development dependencies
-# Note: Some tools like pytype have limited Windows compatibility
-pip install -r requirements-dev.txt
-```
+- **Python & CV Stack Specification:** Pins `ultralytics==8.1.2`, `supervision==0.18.0`, `opencv-python==4.8.1.78`, `PyQt6==6.8.0`, `torch==2.2.0`, and `anthropic==0.7.0` in `requirements.txt`, with Windows-safe dev tooling split into `requirements-dev.txt`.
+- **Multi-Stage Container Build (`Dockerfile`):** Combines Python 3.9, Poetry, and a Node 18 frontend build stage serving via Uvicorn on port `8000` with a `/health` check.
+- **Automated Workspace Initialization (`setup_project.py`, `Makefile`):** Scaffolds `src/frontend/src/components`, `src/shared/testing`, `src/ai_models`, `scripts`, and `test_reports`, and exposes `make install`, `make test`, `make lint`, and `make docker-build` targets.
 
-## Platform Compatibility
+## Tech Stack
 
-### Windows
-- Core functionality fully supported
-- Some development tools have limited compatibility
-  * pytype and certain build tools may require special handling
-  * WSL2 recommended for development environment
-  * Visual Studio Build Tools may be required
+- **Python & Vision:** Python 3.8+, PyTorch 2.2, Ultralytics YOLOv8, Supervision, OpenCV, PyQt6, Anthropic SDK
+- **Frontend Manifest:** React 18, TypeScript, Material UI (`@mui/material`), Emotion, Jest / Testing Library
+- **Infrastructure & QA:** Docker, Docker Compose, Poetry, `pytest` / `pytest-qt`, `black`, `isort`, `mypy`, `flake8`, `.pre-commit-config.yaml`
 
-### Linux
-- Full support for all development tools and dependencies
-- Recommended for development environment
-- Native support for all build tools
+## Quick Start
 
-### macOS
-- Core functionality supported
-- GPU features require additional configuration
-- Some development tools may require Homebrew
+1. Clone the repository and initialize submodules if accessible:
 
-## Usage
+   ```bash
+   git clone --recurse-submodules https://github.com/michaelrapoport/securitronics-video-intelligence.git
+   cd securitronics-video-intelligence
+   ```
 
-```python
-from agenticam import EnhancedAgenticamSystem
+2. Create the expected directory scaffold and install Python dependencies:
 
-# Initialize system
-system = EnhancedAgenticamSystem()
+   ```bash
+   python setup_project.py
+   pip install -r requirements.txt
+   ```
 
-# Start system
-system.start()
-```
+3. Configure environment variables from `.env.template` before running Docker or service builds:
 
-## CI/CD Pipeline
+   ```bash
+   cp .env.template .env
+   ```
 
-The project uses GitHub Actions for continuous integration and deployment.
+## Support
 
-### Continuous Integration
+- **GitHub Sponsors:** https://github.com/sponsors/michaelrapoport
+- **Buy Me a Coffee:** https://www.buymeacoffee.com/michaelrapoport
+- **Ko-fi:** https://ko-fi.com/michaelrapoport
+- **Crypto:**
+  - **USDT:** `TRcCpEQnsUTQWg4axgpqmEkkh99uSP8rdC`
+  - **FARTCOIN:** `CEA4ngqYSPNMSK381StNp13g6bioNCHBgATJzQYZNAAa`
+  - **USDC:** `CEA4ngqYSPNMSK381StNp13g6bioNCHBgATJzQYZNAAa`
+  - **ETC:** `0xdfd9ACEF59E0A7ed2F9911BdEEe59301Fae5e79c`
 
-The CI pipeline runs on every push to main and pull requests:
+## Author & License
 
-- Builds Python package and frontend assets
-- Runs Python tests with pytest
-- Runs frontend tests with Jest
-- Performs linting (black, isort, mypy for Python; ESLint for TypeScript)
-- Builds Docker images
-- Uploads test coverage reports
-
-### Continuous Deployment
-
-Deployment is triggered automatically when a new release is published:
-
-- Builds and tags Docker images with release version
-- Pushes images to GitHub Container Registry
-- Deploys to production server (if configured)
-
-### Required Secrets
-
-For CI pipeline:
-- `GITHUB_TOKEN` (automatically provided)
-
-For CD pipeline (production deployment):
-- `PROD_HOST` - Production server hostname
-- `PROD_USERNAME` - SSH username
-- `PROD_SSH_KEY` - SSH private key
-- `WEATHER_API_KEY` - Weather service API key
-- `TAK_SERVER_ADDRESS` - TAK server address
-- `TAK_SERVER_PORT` - TAK server port
-- `INFLUXDB_ADMIN_USER` - InfluxDB admin username
-- `INFLUXDB_ADMIN_PASSWORD` - InfluxDB admin password
-- `GRAFANA_ADMIN_PASSWORD` - Grafana admin password
-
-### Docker Images
-
-All services are containerized and available on GitHub Container Registry:
-
-- `ghcr.io/[org]/ground-control`
-- `ghcr.io/[org]/swarm-coordinator`
-- `ghcr.io/[org]/video-processor`
-- `ghcr.io/[org]/mission-planner`
-- `ghcr.io/[org]/telemetry-processor`
-- `ghcr.io/[org]/wintak-bridge`
-
-### Local Development
-
-For local development:
-
-```bash
-# Install dependencies
-make install
-
-# Run tests
-make test
-
-# Start services locally
-make run
-
-# Or with Docker
-make docker-build
-make docker-run
-```
-
-### Production Deployment
-
-Production deployment is handled automatically by the CD pipeline. To deploy manually:
-
-1. Set up environment variables in `.env`
-2. Pull the latest images:
-```bash
-docker-compose pull
-```
-3. Start services:
-```bash
-docker-compose up -d
-```
-
-## Project Structure
-
-```
-Agenticam/
-├── src/
-│   ├── core/           # Core system components
-│   ├── swarm/          # Swarm intelligence
-│   ├── tracking/       # Object tracking
-│   ├── network/        # Network communication
-│   ├── visualization/  # UI and visualization
-│   └── utils/          # Utility functions
-├── tests/              # Unit tests
-├── config/             # Configuration files
-└── docs/              # Documentation
-```
-
-## License
-
-MIT License
+- **Author:** **Michael Rapoport** — michaelrapoport@gmail.com · https://github.com/michaelrapoport
+- **License:** MIT License — see [LICENSE](LICENSE)
